@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>سيد الأكيل - المنيو</title>
+<meta name="description" content="منيو سيد الأكيل: مشاوي وفراخ ووجبات وشاورما وكريب. اطلب مباشرة على واتساب.">
+<meta name="theme-color" content="#0d0d0d">
+<meta property="og:title" content="سيد الأكيل - المنيو">
+<meta property="og:description" content="مطعم ومشويات. اطلب مباشرة على واتساب.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme")||"light")}catch(e){document.documentElement.setAttribute("data-theme","light")}</script>
+</head>
+<body>
+<header class="hero">
+  <div class="themes" role="group" aria-label="اللون"><button type="button" data-t="light" aria-pressed="true">فاتح</button><button type="button" data-t="dark" aria-pressed="false">داكن</button></div>
+  <img class="logo" id="logoimg" alt="شعار سيد الأكيل" width="96" height="96">
+  <h1>سيد الأكيل</h1>
+  <p class="tag">مطعم ومشويات · للصنعة أصول</p>
+  <p class="addr">مول الفيوتشر الدور الأرضي · إسكان المستقبل 63 · مدينة الشروق</p>
+  <div class="hero-actions">
+    <a class="btn gold" id="callbtn" href="#">اتصل بينا</a>
+    <button class="btn ghost" type="button" id="goCart">طلبك <span id="heroCount">٠</span></button>
+  </div>
+  
+</header>
+<nav class="chips" id="chips" aria-label="الأقسام"></nav>
+<main id="menu"></main>
+<section class="cart" id="cart">
+  <h2>طلبك</h2>
+  <div id="lines"></div>
+  <div class="seg" role="group" aria-label="نوع الطلب"><button type="button" data-mode="delivery" class="on">توصيل</button><button type="button" data-mode="pickup">استلام من الفرع</button></div>
+  <label>الاسم<input id="name" autocomplete="name"></label>
+  <label>رقم الموبايل<input id="phone" inputmode="tel" autocomplete="tel"></label>
+    <label id="addrWrap">العنوان بالتفصيل<textarea id="address" rows="2"></textarea></label>
+  <label>ملاحظات (اختياري)<textarea id="notes" rows="2"></textarea></label>
+  <p class="err" id="err" role="alert" hidden></p>
+  <a class="send" id="send" href="#" target="_blank" rel="noopener noreferrer">ابعت الطلب على واتساب</a>
+  <p class="hint">هيتفتح واتساب برسالة جاهزة، اضغط إرسال علشان الطلب يوصل للمطعم.</p>
+</section>
+<section class="qr"><h2>QR كود المنيو</h2><canvas id="qrView" width="240" height="240"></canvas><button type="button" id="qrDl">حمّل QR المنيو</button></section>
+<footer class="foot" id="foot"></footer>
+<div class="bar" id="bar" hidden><button type="button" id="barBtn"><span id="barCount"></span><b>عرض الطلب</b><span id="barTotal"></span></button></div>
+<script src="data.js"></script>
+<script src="images.js"></script><script src="images2.js"></script><script src="images3.js"></script><script src="images4.js"></script><script src="images5.js"></script>
+<script src="app.js"></script>
+<script src="qr.js"></script>
+<script src="theme.js"></script>
+<script src="boot.js"></script>
+</body>
+</html>
